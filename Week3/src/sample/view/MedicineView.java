@@ -147,6 +147,7 @@ public class MedicineView {
 
         Button reportsButton =
                 createMenuButton("📊  Reports");
+        reportsButton.setOnAction(e -> openReports());reportsButton.setOnAction(e -> openReports());
 
         // -------------------------
         // Management Section
